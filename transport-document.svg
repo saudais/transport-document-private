@@ -10,7 +10,7 @@
     <text x="70" y="161" fill="#fff" font-size="22" font-weight="700">Transport Establishment</text>
     <text x="70" y="207" fill="#e1fffb" font-size="16">Order No.: 61883677</text>
     <rect x="702" y="62" width="132" height="132" rx="8" fill="#fff"/>
-    <image x="710" y="70" width="116" height="116" href="https://api.qrserver.com/v1/create-qr-code/?size=400x400&amp;margin=8&amp;data=https%3A%2F%2Fsaudais.github.io%2Ftransport-document-private%2F"/>
+    <image x="710" y="70" width="116" height="116" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAAGQAQMAAAC6caSPAAAABlBMVEX///8AAABVwtN+AAAACXBIWXMAAA7EAAAOxAGVKw4bAAACLklEQVR4nO3bPY7DIBAFYKIUW/oIHIWj2UfzUThCShdRWM8fAyvtVgtxpDeF4zh8qZ4cBpwQUNes4vUI4UavT/kkylU/s7cgIMPJofm8nWSlixu94zPHFuIEAjKJJPp0v0mSz8NdDie+W5LDF405QEDeQNZXWGQgh3j1JIOAvI3IXfZJrr3LgoB8BJHyqQKHv5RMN+YchGiBgMwhXn5P5jhHOlPiBQIygfRV+/2VTja6ZN3VbwUC8v/EErrz6JdcXPTiUwZkug3zj/8OAnJRUl95IBHvwLrKdI2nCiAgownNYCnEnOQtSE+1yCxBMJ2dX5yDFQjIaEJJpp4qcYgpsjaDbYuz3N5gQUBGEjqndkqSXJt+L1Ox2NIACMg1iYV/UaK7ArGnmUbbyhUIyGjC89ZUmgVVi7NOFay68IOADCU7Z1SnCg898IIqD6hNfzNVAAEZSw4JcSqSaW2sSt3fF3K0v/sgINclXKuuXLGLcig6acgyFARkDglBGqtuI7XYUpWMVmJJBgEZTZJuOgVZWm3IXRzvPOVuqgACMpjYaHsKut0VjcUq66oqCMglSVerDuRqe7Ez91ogIBNI8bKVK8f6DbE+Bc0FAjKcdDdYz7SvpWqSc/0MBGQCSfSBNVY/QuxR7xsrEJDPIBtPFfwPJ0EWVJvFLhCQeWRpB/K/nn0jtbQ7ViAgQ4lUfRBq0wveWEUKcfTn+kBARhMv3doP7a5olCT/2YuBgFyAoK5Y36Ks68Gf4SqXAAAAAElFTkSuQmCC"/>
 
     <g fill="#7a8586" font-size="14">
       <rect x="42" y="260" width="398" height="88" rx="10" fill="#fff" stroke="#d9e2e3"/><text x="62" y="286">Record No.</text><text x="62" y="322" fill="#303839" font-size="19">7027791784</text>
