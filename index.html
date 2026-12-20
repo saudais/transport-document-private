@@ -9,6 +9,8 @@
 *{box-sizing:border-box}
 body{margin:0;background:#f1f4f4;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
 body.locked>.toolbar,body.locked>#document{display:none!important}
+.shared-view .toolbar,.shared-view .hint{display:none!important}
+.shared-view #document{margin-top:22px}
 .lock-screen{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;background:#f1f4f4}
 body:not(.locked) .lock-screen{display:none}
 .lock-card{width:min(420px,100%);padding:28px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 3px 20px #0000000d}
