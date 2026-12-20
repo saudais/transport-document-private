@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Create Transport Document</title>
+<title>waseeqa-61883677</title>
 <style>
 :root{--teal:#128f84;--pale:#effbf9;--line:#d9e2e3;--ink:#303839}
 *{box-sizing:border-box}
@@ -149,7 +149,7 @@ async function downloadPDF(){
   const btns=document.querySelectorAll(".toolbar button");btns.forEach(b=>b.disabled=true);
   try{
     if(!window.html2pdf){await new Promise((resolve,reject)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js";s.onload=resolve;s.onerror=reject;document.head.appendChild(s)})}
-    await window.html2pdf().set({margin:7,filename:"transport-document.pdf",image:{type:"jpeg",quality:.98},html2canvas:{scale:2,useCORS:true,logging:false},jsPDF:{unit:"mm",format:"a4",orientation:"portrait"},pagebreak:{mode:["avoid-all","css","legacy"]}}).from(document.getElementById("document")).save();
+    await window.html2pdf().set({margin:7,filename:"waseeqa-"+(document.getElementById("orderNo").value.trim()||"document")+".pdf",image:{type:"jpeg",quality:.98},html2canvas:{scale:2,useCORS:true,logging:false},jsPDF:{unit:"mm",format:"a4",orientation:"portrait"},pagebreak:{mode:["avoid-all","css","legacy"]}}).from(document.getElementById("document")).save();
   }catch(e){alert("تعذر التحميل المباشر في هذا المتصفح. استخدم «Print / Save PDF» ثم اختر حفظ في الملفات.");window.print()}
   finally{btns.forEach(b=>b.disabled=false)}
 }
