@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1460" viewBox="0 0 900 1460" role="img" aria-labelledby="title desc">
+  <title id="title">Transport Document</title>
+  <desc id="desc">Transport permit details for Abdullah M. Rashidi Transport Establishment, with driver, truck, route, cargo and dates.</desc>
+  <rect width="900" height="1460" fill="#f1f4f4"/>
+  <rect x="18" y="18" width="864" height="1424" rx="18" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#303839">
+    <rect x="42" y="42" width="816" height="200" rx="12" fill="#128f84"/>
+    <text x="70" y="82" fill="#e1fffb" font-size="17">Transport Document</text>
+    <text x="70" y="128" fill="#fff" font-size="25" font-weight="700">Abdullah M. Rashidi</text>
+    <text x="70" y="161" fill="#fff" font-size="22" font-weight="700">Transport Establishment</text>
+    <text x="70" y="207" fill="#e1fffb" font-size="16">Order No.: 61883677</text>
+    <rect x="702" y="62" width="132" height="132" rx="8" fill="#fff"/>
+    <image x="710" y="70" width="116" height="116" href="https://api.qrserver.com/v1/create-qr-code/?size=400x400&amp;margin=8&amp;data=https%3A%2F%2Fsaudais.github.io%2Ftransport-document-private%2F"/>
+
+    <g fill="#7a8586" font-size="14">
+      <rect x="42" y="260" width="398" height="88" rx="10" fill="#fff" stroke="#d9e2e3"/><text x="62" y="286">Record No.</text><text x="62" y="322" fill="#303839" font-size="19">7027791784</text>
+      <rect x="460" y="260" width="398" height="88" rx="10" fill="#fff" stroke="#d9e2e3"/><text x="480" y="286">Mobile</text><text x="480" y="322" fill="#303839" font-size="19">0535873536</text>
+      <rect x="42" y="360" width="816" height="88" rx="10" fill="#fff" stroke="#d9e2e3"/><text x="62" y="387">Address</text><text x="62" y="423" fill="#303839" font-size="19">nil</text>
+      <rect x="42" y="460" width="398" height="88" rx="10" fill="#fff" stroke="#d9e2e3"/><text x="62" y="486">Issue Date</text><text x="62" y="522" fill="#303839" font-size="19">27/7/2026</text>
+      <rect x="460" y="460" width="398" height="88" rx="10" fill="#fff" stroke="#d9e2e3"/><text x="480" y="486">Loading / Unloading Date</text><text x="480" y="522" fill="#303839" font-size="19">2/8/2026</text>
+    </g>
+
+    <rect x="42" y="560" width="398" height="232" rx="10" fill="#fff" stroke="#d9e2e3"/>
+    <text x="62" y="592" fill="#128f84" font-size="18" font-weight="700">Driver Information</text>
+    <text x="62" y="627" fill="#7a8586" font-size="14">Name</text><text x="62" y="651" font-size="17">Jalal Din Bin Khalid</text>
+    <text x="62" y="684" fill="#7a8586" font-size="14">National ID / Residency</text><text x="62" y="708" font-size="17">2188992107</text>
+    <text x="62" y="741" fill="#7a8586" font-size="14">Mobile</text><text x="62" y="765" font-size="17">0574987309</text>
+
+    <rect x="460" y="560" width="398" height="232" rx="10" fill="#fff" stroke="#d9e2e3"/>
+    <text x="480" y="592" fill="#128f84" font-size="18" font-weight="700">Truck Information</text>
+    <text x="480" y="627" fill="#7a8586" font-size="14">Plate No.</text><text x="480" y="651" font-size="17">B T Y 9013</text>
+    <text x="480" y="684" fill="#7a8586" font-size="14">Owner</text><text x="480" y="708" font-size="16">Abdullah M. Rashidi Transport Establishment</text>
+    <text x="480" y="741" fill="#7a8586" font-size="14">Owner ID No.</text><text x="480" y="765" font-size="17">7027791784</text>
+
+    <rect x="42" y="808" width="816" height="102" rx="10" fill="#effbf9" stroke="#b8e8e2"/>
+    <text x="90" y="842" fill="#7a8586" font-size="14">From</text><text x="90" y="879" font-size="22" font-weight="700">Duba</text>
+    <text x="425" y="870" fill="#128f84" font-size="30">←</text>
+    <text x="530" y="842" fill="#7a8586" font-size="14">To</text><text x="530" y="879" font-size="22" font-weight="700">المدينة المنورة</text>
+
+    <rect x="42" y="928" width="816" height="52" rx="6" fill="#128f84"/>
+    <text x="70" y="961" fill="#fff" font-size="16" font-weight="700">#</text><text x="190" y="961" fill="#fff" font-size="16" font-weight="700">Item</text><text x="475" y="961" fill="#fff" font-size="16" font-weight="700">Quantity</text><text x="675" y="961" fill="#fff" font-size="16" font-weight="700">Weight</text>
+    <g font-size="17">
+      <rect x="42" y="980" width="816" height="54" fill="#fff" stroke="#cbd5d7"/><text x="70" y="1015">10143</text><text x="190" y="1015">إسمنت</text><text x="475" y="1015">100</text><text x="675" y="1015">26 tons</text>
+      <rect x="42" y="1034" width="816" height="54" fill="#fff" stroke="#cbd5d7"/>
+      <rect x="42" y="1088" width="816" height="54" fill="#fff" stroke="#cbd5d7"/>
+      <rect x="42" y="1142" width="816" height="54" fill="#fff" stroke="#cbd5d7"/>
+      <rect x="42" y="1196" width="816" height="54" fill="#fff" stroke="#cbd5d7"/>
+      <rect x="42" y="1250" width="816" height="54" fill="#fff" stroke="#cbd5d7"/>
+    </g>
+    <path d="M165 928v376M448 928v376M645 928v376" stroke="#cbd5d7" fill="none"/>
+
+    <rect x="295" y="1324" width="310" height="66" rx="10" fill="#fff" stroke="#128f84" stroke-width="3" transform="rotate(-3 450 1357)"/>
+    <text x="450" y="1354" text-anchor="middle" fill="#128f84" font-size="15" font-weight="700">Abdullah M. Rashidi Transport Establishment</text>
+    <text x="450" y="1377" text-anchor="middle" fill="#128f84" font-size="15" font-weight="700">7027791784</text>
+  </g>
+</svg>
