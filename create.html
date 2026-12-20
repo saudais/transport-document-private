@@ -118,6 +118,8 @@ function collect(){const d={};ids.forEach(id=>d[id]=document.getElementById(id).
 function encodeShareData(data){return btoa(unescape(encodeURIComponent(JSON.stringify(data))))}
 function decodeShareData(encoded){return JSON.parse(decodeURIComponent(escape(atob(encoded))))}
 function updateQR(){
+  const order=document.getElementById("orderNo").value.trim().replace(/[^A-Za-z0-9_-]/g,"")||"document";
+  document.title="waseeqa-"+order;
   const url=new URL(window.location.href);
   url.hash="view="+encodeShareData(collect());
   document.getElementById("qr").src="https://api.qrserver.com/v1/create-qr-code/?size=400x400&margin=8&data="+encodeURIComponent(url.href);
@@ -149,7 +151,7 @@ async function downloadPDF(){
   const btns=document.querySelectorAll(".toolbar button");btns.forEach(b=>b.disabled=true);
   try{
     if(!window.html2pdf){await new Promise((resolve,reject)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js";s.onload=resolve;s.onerror=reject;document.head.appendChild(s)})}
-    await window.html2pdf().set({margin:7,filename:"waseeqa-"+(document.getElementById("orderNo").value.trim()||"document")+".pdf",image:{type:"jpeg",quality:.98},html2canvas:{scale:2,useCORS:true,logging:false},jsPDF:{unit:"mm",format:"a4",orientation:"portrait"},pagebreak:{mode:["avoid-all","css","legacy"]}}).from(document.getElementById("document")).save();
+    await window.html2pdf().set({margin:7,filename:"waseeqa-"+(document.getElementById("orderNo").value.trim().replace(/[^A-Za-z0-9_-]/g,"")||"document")+".pdf",image:{type:"jpeg",quality:.98},html2canvas:{scale:2,useCORS:true,logging:false},jsPDF:{unit:"mm",format:"a4",orientation:"portrait"},pagebreak:{mode:["avoid-all","css","legacy"]}}).from(document.getElementById("document")).save();
   }catch(e){alert("تعذر التحميل المباشر في هذا المتصفح. استخدم «Print / Save PDF» ثم اختر حفظ في الملفات.");window.print()}
   finally{btns.forEach(b=>b.disabled=false)}
 }
