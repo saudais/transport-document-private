@@ -127,6 +127,7 @@ function openSharedView(){
     renderRows();
     document.body.classList.remove("locked");
     document.body.classList.add("shared-view");
+    updateQR();
     document.querySelectorAll("#document input").forEach(input=>{input.readOnly=true;input.tabIndex=-1});
     document.querySelector(".toolbar").style.display="none";
     const hint=document.querySelector(".hint");hint.textContent="Read-only transport details opened from the QR code.";
