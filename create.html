@@ -60,7 +60,7 @@ td .static-field{text-align:center;padding:9px 4px;font-size:14px}
 </section>
 <nav class="toolbar">
 <button type="button" onclick="downloadPDF()">Download PDF</button>
-<button type="button" onclick="window.print()">Print / Save PDF</button>
+<button type="button" onclick="printDocument()">Print / Save PDF</button>
 <button class="secondary" type="button" onclick="showData()">View QR Data</button>
 <button class="secondary" type="button" onclick="blankForm()">New Blank</button>
 <button class="secondary" type="button" onclick="resetForm()">Reset Original Data</button>
@@ -111,6 +111,8 @@ td .static-field{text-align:center;padding:9px 4px;font-size:14px}
 <dialog id="dataDialog" style="max-width:700px;width:92%;border:0;border-radius:12px;padding:20px"><h3>Data Encoded in QR</h3><pre id="qrData" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><button onclick="document.getElementById('dataDialog').close()">Close</button></dialog>
 <script>
 const ids=["company","orderNo","recordNo","phone","address","issueDate","loadDate","driverName","driverIqama","driverPhone","plate","owner","ownerId","from","to","stampCompany","stampId"];
+function todayDate(){const d=new Date();return d.getDate()+"/"+(d.getMonth()+1)+"/"+d.getFullYear()}
+if(!location.hash.startsWith("#view="))document.getElementById("issueDate").value=todayDate();
 const original={};ids.forEach(id=>original[id]=document.getElementById(id).value);
 let cargo=[{n:"10143",item:"إسمنت",qty:"100",weight:"26 tons"},...Array.from({length:7},()=>({n:"",item:"",qty:"",weight:""}))];
 function renderRows(){const body=document.getElementById("cargoRows");body.innerHTML="";cargo.forEach((r,i)=>{const tr=document.createElement("tr");["n","item","qty","weight"].forEach(k=>{const td=document.createElement("td"),inp=document.createElement("input");inp.value=r[k];inp.setAttribute("aria-label",k);inp.addEventListener("input",()=>{cargo[i][k]=inp.value;updateQR()});td.appendChild(inp);tr.appendChild(td)});body.appendChild(tr)})}
@@ -146,8 +148,10 @@ function openSharedView(){
 ids.forEach(id=>document.getElementById(id).addEventListener("input",updateQR));
 function showData(){document.getElementById("qrData").textContent=JSON.stringify(collect(),null,2);document.getElementById("dataDialog").showModal()}
 function resetForm(){ids.forEach(id=>document.getElementById(id).value=original[id]);cargo=[{n:"10143",item:"إسمنت",qty:"100",weight:"26 tons"},...Array.from({length:7},()=>({n:"",item:"",qty:"",weight:""}))];renderRows();updateQR()}
-function blankForm(){ids.forEach(id=>document.getElementById(id).value="");cargo=Array.from({length:8},()=>({n:"",item:"",qty:"",weight:""}));renderRows();updateQR()}
+function blankForm(){ids.forEach(id=>document.getElementById(id).value="");document.getElementById("issueDate").value=todayDate();cargo=Array.from({length:8},()=>({n:"",item:"",qty:"",weight:""}));renderRows();updateQR()}
+function printDocument(){document.getElementById("issueDate").value=todayDate();updateQR();window.print()}
 async function downloadPDF(){
+  document.getElementById("issueDate").value=todayDate();updateQR();
   const btns=document.querySelectorAll(".toolbar button");btns.forEach(b=>b.disabled=true);
   try{
     if(!window.html2pdf){await new Promise((resolve,reject)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js";s.onload=resolve;s.onerror=reject;document.head.appendChild(s)})}
